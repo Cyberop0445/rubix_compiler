@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rubix-compiler"
+version = "0.1.0"
+description = "Subspace-Constrained Multi-Axis Quantum Circuit Compilation Pass for Qiskit"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Paras Singhal", email = "founder@victussustinere.org" }]
+dependencies = [
+    "qiskit>=2.0.0",
+    "numpy>=1.26.0",
+]
